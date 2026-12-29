@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>허희주의 프로젝트</title>
+    <meta name="description" content="허희주가 직접 만든 프로젝트와 회사에서 함께한 프로젝트를 모았습니다." />
+    <meta property="og:title" content="허희주의 프로젝트" />
+    <meta property="og:description" content="직접 만든 프로젝트와 회사에서 함께한 프로젝트를 모았습니다." />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>안녕하세요,<br />허희주입니다.</h1>
+      <div>
+        <p>기획부터 설계, 개발, 운영까지 이어서 하는 소프트웨어 엔지니어입니다. 이런 게 있으면 좋겠다 싶으면 직접 만들어 봅니다. 그렇게 만든 것들과 회사에서 함께한 프로젝트를 여기에 모았습니다.</p>
+        <p class="links"><a href="https://github.com/jennnyheo">GitHub</a> <a href="https://www.linkedin.com/in/heeju-heo-a400a3172">LinkedIn</a></p>
+      </div>
+    </header>
+    <main>
+      <section aria-labelledby="made">
+        <h2 id="made">직접 만든 프로젝트</h2>
+        <ol class="made-list">
+{{made}}
+        </ol>
+      </section>
+      <section aria-labelledby="work">
+        <h2 id="work">회사에서 함께한 프로젝트 <small>{{workCount}}개</small></h2>
+        <ol class="rows">
+{{work}}
+        </ol>
+      </section>
+      <section aria-labelledby="study">
+        <h2 id="study">공부하며 만든 것</h2>
+        <ol class="rows">
+{{study}}
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>
