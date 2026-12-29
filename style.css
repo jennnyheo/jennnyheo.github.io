@@ -19,6 +19,7 @@ a:hover { text-decoration-thickness: 2px; }
 header, section { max-width: calc(1280px + 2 * var(--gap)); margin-inline: auto; padding-inline: var(--gap); }
 header { display: grid; grid-template-columns: 3fr 2fr; gap: 28px 64px; align-items: end; padding-block: clamp(64px, 12svh, 128px) 80px; }
 h1 { font-size: clamp(42px, 6.4vw, 88px); font-weight: 800; line-height: 1.12; letter-spacing: -0.045em; }
+.hello { font-size: clamp(19px, 1.6vw, 22px); font-weight: 500; letter-spacing: -0.01em; }
 h2 { font-size: clamp(30px, 3.2vw, 44px); font-weight: 800; letter-spacing: -0.03em; }
 h2 small { margin-left: 4px; color: var(--muted); }
 h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.45; }
